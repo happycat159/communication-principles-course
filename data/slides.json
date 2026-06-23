@@ -1,0 +1,16 @@
+[
+  {
+    "week": "第 1 讲",
+    "title": "课程导论与通信系统模型",
+    "date": "待更新",
+    "description": "课程安排、基本概念、通信系统组成。",
+    "file": "slides/week-01-introduction.pdf"
+  },
+  {
+    "week": "第 2 讲",
+    "title": "信号、频谱与带宽",
+    "date": "待更新",
+    "description": "信号表示、频域分析与带宽概念。",
+    "file": "slides/week-02-signal-spectrum.pdf"
+  }
+]

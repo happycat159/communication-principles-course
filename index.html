@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="通信原理课程网站，提供课程通知、每次课幻灯片下载与学习资料。">
+    <title>通信原理课程</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top">通信原理</a>
+        <div class="nav-links">
+          <a href="#slides">课程幻灯片</a>
+          <a href="#resources">学习资料</a>
+          <a href="#upload">上传说明</a>
+        </div>
+      </nav>
+
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Principles of Communication</p>
+          <h1>通信原理课程网站</h1>
+          <p>
+            这里集中发布课程通知、每次课幻灯片、复习资料与补充阅读。同学们可以按周次查看并下载课件。
+          </p>
+          <a class="primary-action" href="#slides">查看课件</a>
+        </div>
+        <aside class="notice-panel">
+          <h2>课程提醒</h2>
+          <p>请以课堂通知为准。课件会在每次课前后更新，建议同学们课前预习、课后复盘。</p>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="content-grid">
+        <div class="main-column">
+          <section class="section" id="slides">
+            <div class="section-heading">
+              <p class="eyebrow">Slides</p>
+              <h2>课程幻灯片</h2>
+            </div>
+            <div class="slide-list" id="slideList" aria-live="polite">
+              <p class="muted">正在加载课件列表...</p>
+            </div>
+          </section>
+
+          <section class="section" id="resources">
+            <div class="section-heading">
+              <p class="eyebrow">Resources</p>
+              <h2>学习资料</h2>
+            </div>
+            <div class="resource-list">
+              <a href="slides/" class="resource-card">
+                <span>课件目录</span>
+                <strong>查看全部文件</strong>
+              </a>
+              <a href="#upload" class="resource-card">
+                <span>教师维护</span>
+                <strong>如何上传新课件</strong>
+              </a>
+            </div>
+          </section>
+
+          <section class="section" id="upload">
+            <div class="section-heading">
+              <p class="eyebrow">Teacher Guide</p>
+              <h2>每次课如何上传幻灯片</h2>
+            </div>
+            <ol class="steps">
+              <li>把 PPT 或 PDF 文件放入 <code>slides/</code> 文件夹。</li>
+              <li>打开 <code>data/slides.json</code>，按已有格式新增一条课程记录。</li>
+              <li>提交并推送到 GitHub，GitHub Pages 会自动更新网页。</li>
+            </ol>
+          </section>
+        </div>
+
+        <aside class="sidebar">
+          <section class="ad-slot">
+            <span class="ad-label">广告位</span>
+            <h2>课程相关推广</h2>
+            <p>这里可以放与学习、教材、实验工具相关的合规广告或赞助说明。</p>
+            <a href="#" aria-label="广告链接占位">了解更多</a>
+          </section>
+
+          <section class="ad-slot subtle">
+            <span class="ad-label">Sponsor</span>
+            <h2>赞助展示</h2>
+            <p>建议保持少量、清晰标识，并确保广告不影响同学下载和阅读课件。</p>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>通信原理课程网站 · 基于 GitHub Pages 发布</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
